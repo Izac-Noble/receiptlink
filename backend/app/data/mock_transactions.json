@@ -1,0 +1,8 @@
+[
+  {"merchant": "Walmart Supercenter", "amount": "42.81", "transaction_date": "2026-06-10", "category": "Groceries"},
+  {"merchant": "Starbucks", "amount": "6.74", "transaction_date": "2026-06-09", "category": "Dining"},
+  {"merchant": "Best Buy", "amount": "129.99", "transaction_date": "2026-06-08", "category": "Electronics"},
+  {"merchant": "Target", "amount": "58.22", "transaction_date": "2026-06-06", "category": "Groceries"},
+  {"merchant": "Netflix", "amount": "15.49", "transaction_date": "2026-06-01", "category": "Entertainment"},
+  {"merchant": "Delta Airlines", "amount": "318.20", "transaction_date": "2026-05-29", "category": "Travel"}
+]
